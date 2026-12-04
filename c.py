@@ -12,5 +12,8 @@ email_entry = tk.Entry(window)
 email_entry.grid(row=1, column=1, padx=5, pady=5)
 
 tk.Button(window, text="Submit").grid(row=2, column=0, columnspan=2, pady=10)
+name_entry.grid(row=0, column=1, sticky="ew")
+
+window.columnconfigure(1, weight=1)
 
 window.mainloop()
