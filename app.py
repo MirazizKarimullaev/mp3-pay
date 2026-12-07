@@ -10,4 +10,4 @@ def play(filename):
     pygame.mixer.music.play()
     while pygame.mixer.music.get_busy() == True:
         continue
-play('RUSHE.mp3')
+play('RushE')
