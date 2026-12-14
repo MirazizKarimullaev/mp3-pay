@@ -16,6 +16,11 @@ def play(filename):
             if kb.is_pressed('q'):
                 y = False
                 print("music quit")
+                while True:
+                    if kb.is_pressed('q'):
+                        continue
+                    else:
+                        break
             continue
         except:
 
@@ -31,15 +36,26 @@ window.title("Sign Up")
 window.configure(bg="#3AA35A")
 window.geometry("1000x1000")
 
-# --- pack() is used for the window's own widgets ---
+#    --- pack() is used for the window's own widgets ---
 
 choose_1 = tk.Button(
-    window, text="Submit",
+    window, text="rush e",
     font=("Arial", 12, "bold"),
     bg="#2b6cb0", fg="white",
     activebackground="#1a4a80", activeforeground="white",
     cursor="hand2", padx=20, pady=4,
+    command= play("RE.mp3")
 )
-submit.pack(pady=10)
+choose_1.pack()
+
 
 window.mainloop()
+x=int(input("son"))
+if x==1:
+    play("RE.mp3")
+elif x==2:
+    play("MEGA.mp3")
+elif x==3:
+    play("Rain.mp3")
+elif x==4:
+    play("taste.mp3")
