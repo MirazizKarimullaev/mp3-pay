@@ -15,6 +15,7 @@ def play(filename):
         try:
             if kb.is_pressed('q'):
                 y = False
+                print("music quit")
             continue
         except:
 
@@ -28,10 +29,11 @@ def play(filename):
 window = tk.Tk()
 window.title("Sign Up")
 window.configure(bg="#3AA35A")
-window.geometry("700x500")
+window.geometry("1000x1000")
 
 # --- pack() is used for the window's own widgets ---
-submit = tk.Button(
+
+choose_1 = tk.Button(
     window, text="Submit",
     font=("Arial", 12, "bold"),
     bg="#2b6cb0", fg="white",
