@@ -9,23 +9,11 @@ pg.display.init()
 
 def play(filename):
     pg.mixer.music.load(filename)
-    pg.mixer.music.play()
+    pg.mixer.music.play(loops=0)
     y = True
-    while pg.mixer.music.get_busy() == True and y == True:
-        try:
-            if kb.is_pressed('q'):
-                y = False
-                print("music quit")
-                while True:
-                    if kb.is_pressed('q'):
-                        continue
-                    else:
-                        break
-            continue
-        except:
-
-            continue
-        continue
+def KAKAPOOPOO(filename):
+    if pg.mixer.music.get_busy() != True:
+            play(filename)
 #play("RE.mp3")
 #play("MEGA.mp3")
 #play("Rain.mp3")
@@ -44,18 +32,9 @@ choose_1 = tk.Button(
     bg="#2b6cb0", fg="white",
     activebackground="#1a4a80", activeforeground="white",
     cursor="hand2", padx=20, pady=4,
-    command= play("RE.mp3")
+    command=lambda: KAKAPOOPOO("MEGA.mp3")
 )
 choose_1.pack()
 
 
 window.mainloop()
-x=int(input("son"))
-if x==1:
-    play("RE.mp3")
-elif x==2:
-    play("MEGA.mp3")
-elif x==3:
-    play("Rain.mp3")
-elif x==4:
-    play("taste.mp3")
