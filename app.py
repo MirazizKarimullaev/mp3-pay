@@ -6,7 +6,38 @@ import time
 import random
 pg.mixer.init()
 pg.display.init()
-
+song = {
+    "song_1": {
+        "name": "Rush E",
+        "mp3id": "RE.mp3",
+        "imageid": "RUSH E.jpeg",
+        "artist": "Sheet Music Boss",
+        "length": "2:44"},
+    "song_2" :  {
+        "name": "MEGALOVANIA",
+        "mp3id": "MEGA.mp3",
+        "imageid": None,
+        "artist": "Toby Fox",
+        "length": "2:40"},
+    "song_3" :  {
+        "name": "Money Game part 1",
+        "mp3id": "MoneyGame.mp3",
+        "imageid": None,
+        "artist": "Ren",
+        "length": "3:28"},
+    "song_4" :  {
+        "name": "Money Game part 2 (Clean)",
+        "mp3id": "mg2clean.mp3",
+        "imageid": None,
+        "artist": "Ren",
+        "length": "3:38"},
+    "song_5" :  {
+        "name": "Money Game part 3 (Clean)",
+        "mp3id": "mg3clean.mp3",
+        "imageid": None,
+        "artist": "Ren",
+        "length": "9:19"},
+}
 def play(filename):
     pg.mixer.music.load(filename)
     pg.mixer.music.play(loops=0)
@@ -23,7 +54,7 @@ window = tk.Tk()
 window.title("Sign Up")
 window.configure(bg="#3AA35A")
 window.geometry("1000x1000")
-mainloop(
+
 #    --- pack() is used for the window's own widgets ---
 
 choose_1 = tk.Button(
@@ -47,4 +78,3 @@ choose_1.pack()
 window.mainloop()
 time.sleep(1)
 choose_1.pack_forget()
-)
