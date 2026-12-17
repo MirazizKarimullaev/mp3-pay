@@ -23,18 +23,28 @@ window = tk.Tk()
 window.title("Sign Up")
 window.configure(bg="#3AA35A")
 window.geometry("1000x1000")
-
+mainloop(
 #    --- pack() is used for the window's own widgets ---
 
 choose_1 = tk.Button(
-    window, text="rush e",
+    window, text="Rush E",
     font=("Arial", 12, "bold"),
     bg="#2b6cb0", fg="white",
     activebackground="#1a4a80", activeforeground="white",
     cursor="hand2", padx=20, pady=4,
-    command=lambda: KAKAPOOPOO("MEGA.mp3")
+    command=lambda: KAKAPOOPOO("RE.mp3")
+)
+choose_2 = tk.Button(
+    window, text="Rush E",
+    font=("Arial", 12, "bold"),
+    bg="#2b6cb0", fg="white",
+    activebackground="#1a4a80", activeforeground="white",
+    cursor="hand2", padx=20, pady=4,
+    command=lambda: KAKAPOOPOO("RE.mp3")
 )
 choose_1.pack()
 
-
 window.mainloop()
+time.sleep(1)
+choose_1.pack_forget()
+)

@@ -1,21 +1,35 @@
 import tkinter as tk
+from tkinter import ttk
 
-root = tk.Tk()  # Create the main window
+# Create and configure the window
+win = tk.Tk()
+win.title("Tkinter File Example")
 
-# Create a TV remote UI
-turn_on = tk.Button(root, text="ON")
-turn_on.pack()
+#############
+# Function to be executed when the append button is clicked
+# Change this to whatever you want to happen when the button is clicked.
+#############
+def append_click():
+    # Open a text file in append mode, and write the user's string to it
+    with open('tkinter_reddit_example.txt', 'a') as f:
+        f.write(usertext.get() + '\n')
+        # Change the button's text to indicate the function ran
+        append_button.configure(text='Appended!')
 
-turn_off = tk.Button(root, text="OFF", command=root.destroy)
-turn_off.pack()
+# Label for the textbox
+textbox_label = ttk.Label(win, text="Text to append:")
+textbox_label.grid(column=0, row=0)
 
-volume = tk.Label(root, text="VOLUME")
-volume.pack()
+# Textbox for the user to type in
+usertext = tk.StringVar()
+usertext_entered = ttk.Entry(win, textvariable=usertext)
+usertext_entered.grid(column=0, row=1)
 
-vol_up = tk.Button(root, text="+")
-vol_up.pack()
+# Button for user to click to append text to a file
+append_button = ttk.Button(win, text='Append', command=append_click)
+append_button.grid(column=0, row=2)
 
-vol_down = tk.Button(root, text="-")
-vol_down.pack()
+# Place the cursor in the text box when the app is started
+usertext_entered.focus()
 
-root.mainloop()
+win.mainloop()
