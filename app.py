@@ -61,7 +61,10 @@ window.geometry("1000x1000")
 image = Image.open('RUSHE.png')
 image = tk.PhotoImage(image)
 
-image1 = tk.Label(window, image)
+image1 = tk.Label(window, image=image
+
+#tk.Label ( parameters )
+# parameters , screen (blablabla) text
 
 # choose_1 = tk.Button(
 #     window, text="Rush E",
