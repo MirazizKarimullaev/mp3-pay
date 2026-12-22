@@ -4,9 +4,6 @@ import pygame as pg
 import os
 import time
 import random
-from tkinter import PhotoImage
-from PIL import Image, ImageTk
-
 pg.mixer.init()
 pg.display.init()
 song = {
@@ -51,39 +48,40 @@ def KAKAPOOPOO(filename):
 #play("MEGA.mp3")
 #play("Rain.mp3")
 #play("taste.mp3")
-
-
+def displayimage(filename):
+    global image
+    image = tk.PhotoImage(file=filename)
+    image1.config(image= image)
+    image1.pack(side="top")
 window = tk.Tk()
-window.title("Play song")
+window.title("mp3 player")
 window.configure(bg="#3AA35A")
 window.geometry("1000x1000")
 
-image = Image.open('RUSHE.png')
-image = tk.PhotoImage(image)
+image1 = tk.Label(window)
 
-image1 = tk.Label(window, image=image
-
-#tk.Label ( parameters )
+# tk.Label ( parameters )
 # parameters , screen (blablabla) text
 
-# choose_1 = tk.Button(
-#     window, text="Rush E",
-#     font=("Arial", 12, "bold"),
-#     bg="#2b6cb0", fg="white",
-#     activebackground="#1a4a80", activeforeground="white",
-#     cursor="hand2", padx=20, pady=4,
-#     command=lambda: KAKAPOOPOO(song["1"]["mp3id"])
-# )
-# choose_2 = tk.Button(
-#     window, text="MEGALOVAINA",
-#     font=("Arial", 12, "bold"),
-#     bg="#2b6cb0", fg="white",
-#     activebackground="#1a4a80", activeforeground="white",
-#     cursor="hand2", padx=20, pady=4,
-#     command=lambda: KAKAPOOPOO(song["2"]["mp3id"])
-# )
-# choose_1.pack()
-# choose_2.pack()
+choose_1 = tk.Button(
+    window, text="Rush E",
+    font=("Arial", 12, "bold"),
+    bg="#2b6cb0", fg="white",
+    activebackground="#1a4a80", activeforeground="white",
+    cursor="hand2", padx=20, pady=4,
+    command=lambda: KAKAPOOPOO(song["1"]["mp3id"])
+)
+choose_2 = tk.Button(
+    window, text="MEGALOVAINA",
+    font=("Arial", 12, "bold"),
+    bg="#2b6cb0", fg="white",
+    activebackground="#1a4a80", activeforeground="white",
+    cursor="hand2", padx=20, pady=4,
+    command=lambda: displayimage("RUSHE.png"))
+
+choose_1.pack()
+choose_2.pack()
 image1.pack()
 window.mainloop()
+
 
