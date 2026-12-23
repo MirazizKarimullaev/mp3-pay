@@ -77,7 +77,7 @@ choose_2 = tk.Button(
     bg="#2b6cb0", fg="white",
     activebackground="#1a4a80", activeforeground="white",
     cursor="hand2", padx=20, pady=4,
-    command=lambda: displayimage("RUSHE.png"))
+    command=lambda: displayimage("MEGA.webp"))
 
 choose_1.pack()
 choose_2.pack()
